@@ -1,12 +1,12 @@
 {
- "updated_at_eet": "2026-11-29 22:46",
+ "updated_at_eet": "2026-11-29 23:29",
  "channels": {
   "youtube_ar": {"name": "Yahya Drama | دراما يحيى", "handle": "@yahyadrama", "url": "https://www.youtube.com/@yahyadrama", "subs": 2, "videos": 35, "views": 4372},
   "youtube_en": {"name": "Yahya Drama", "handle": "@yahyadramaEN", "url": "https://www.youtube.com/@yahyadramaEN", "subs": 0, "videos": 3, "views": 902},
   "tiktok": {"name": "Yahya Drama | دراما يحيى", "handle": "@yehea_drama", "url": "https://www.tiktok.com/@yehea_drama", "followers": 9, "posts": 2},
   "facebook": {"name": "Mohammed Yehea", "url": "https://www.facebook.com/profile.php?id=100029179912921", "followers": 5600, "earnings_30d_usd": 0.1}
  },
- "publishing": {"queue_count": 7, "daily_limit": "10/10", "next_slot_eet": "21:49",
+ "publishing": {"queue_count": 7, "daily_limit": "9/10", "next_slot_eet": "23:46",
   "published_today": ["ENEMY EP05 — الحلقة", "ENEMY EP05 — الشورت", "ليلى منصور EP05 — الحلقة", "ليلى منصور EP05 — الشورت", "غريمي في المسبح EP05 — الحلقة"],
   "backlog_remaining": 28},
  "episodes": [
