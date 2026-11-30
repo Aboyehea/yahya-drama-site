@@ -1,40 +1,40 @@
 {
-  "updated_at_eet": "2026-11-30 23:37",
+  "updated_at_eet": "2026-11-30 23:52",
   "channels": {
     "youtube_ar": {
-      "name": "Yahya Drama | دراما يحيى",
       "handle": "@yahyadrama",
-      "url": "https://www.youtube.com/@yahyadrama",
+      "name": "Yahya Drama | دراما يحيى",
       "subs": 3,
-      "videos": 45,
+      "url": "https://www.youtube.com/@yahyadrama",
+      "videos": 46,
       "views": 4486
     },
     "youtube_en": {
-      "name": "Yahya Drama",
       "handle": "@yahyadramaEN",
-      "url": "https://www.youtube.com/@yahyadramaEN",
+      "name": "Yahya Drama",
       "subs": 0,
+      "url": "https://www.youtube.com/@yahyadramaEN",
       "videos": 3,
       "views": 906
     },
     "tiktok": {
-      "name": "Yahya Drama | دراما يحيى",
-      "handle": "@yehea_drama",
-      "url": "https://www.tiktok.com/@yehea_drama",
       "followers": 9,
-      "posts": 2
+      "handle": "@yehea_drama",
+      "name": "Yahya Drama | دراما يحيى",
+      "posts": 2,
+      "url": "https://www.tiktok.com/@yehea_drama"
     },
     "facebook": {
-      "name": "Mohammed Yehea",
-      "url": "https://www.facebook.com/profile.php?id=100029179912921",
+      "earnings_30d_usd": 0.1,
       "followers": 5600,
-      "earnings_30d_usd": 0.1
+      "name": "Mohammed Yehea",
+      "url": "https://www.facebook.com/profile.php?id=100029179912921"
     }
   },
   "publishing": {
-    "queue_count": 7,
+    "queue_count": 6,
     "daily_limit": "10/10",
-    "next_slot_eet": "23:46",
+    "next_slot_eet": "00:47",
     "published_today": [
       "ENEMY EP06 — الحلقة",
       "ENEMY EP06 — الشورت",
@@ -44,29 +44,120 @@
       "غريمي في المسبح EP06 — الشورت",
       "ENEMY EP07 — الحلقة",
       "ENEMY EP07 — الشورت",
-      "ليلى منصور EP07 — الحلقة"
+      "ليلى منصور EP07 — الحلقة",
+      "ليلى منصور EP07 — الشورت"
     ],
     "backlog_remaining": 18
   },
   "episodes": [
-    {"series": "ENEMY | عدوتي", "episode": "EP03", "status": "قيد التوليد", "shots": "16/21", "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة"},
-    {"series": "ENEMY | عدوتي", "episode": "EP04", "status": "قيد التوليد", "shots": "10/21", "note": "اتفحصت: 10 ناجح و11 فاشل — مستنية إعادة اللقطات الفاشلة"},
-    {"series": "ENEMY | عدوتي", "episode": "EP02", "status": "قيد التوليد", "shots": "0/21", "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير"},
-    {"series": "ENEMY | عدوتي", "episode": "EP05", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "ENEMY | عدوتي", "episode": "EP06", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "ليلى منصور", "episode": "EP05", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "ليلى منصور", "episode": "EP06", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "غريمي في المسبح", "episode": "EP05", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "غريمي في المسبح", "episode": "EP06", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "ليلى منصور", "episode": "EP02", "status": "قيد التوليد", "shots": "18/21", "note": "اتفحصت: 18 ناجح و3 فاشل — مستنية إعادة اللقطات الفاشلة"},
-    {"series": "غريمي في المسبح", "episode": "EP02", "status": "قيد التوليد", "shots": "14/21", "note": "اتفحصت: 14 ناجح و7 فاشل — مستنية إعادة اللقطات الفاشلة"},
-    {"series": "وصفة الخيانة", "episode": "EP01", "status": "منشورة", "shots": "21/21", "note": "منشورة على يوتيوب"},
-    {"series": "سر المقبرة", "episode": "EP01", "status": "قيد التوليد", "shots": "18/21", "note": "اتفحصت: 18 ناجح و3 فاشل — مستنية إعادة اللقطات الفاشلة"},
-    {"series": "THE WITNESS", "episode": "EP01", "status": "منشورة", "shots": "21/21", "note": "منشورة على القناة الأجنبية"},
-    {"series": "THE WITNESS", "episode": "EP02", "status": "مستنية", "shots": "0/21", "note": "الورق جاهز — مستني التوليد"}
+    {
+      "episode": "EP03",
+      "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة",
+      "series": "ENEMY | عدوتي",
+      "shots": "16/21",
+      "status": "قيد التوليد"
+    },
+    {
+      "episode": "EP04",
+      "note": "اتفحصت: 10 ناجح و11 فاشل — مستنية إعادة اللقطات الفاشلة",
+      "series": "ENEMY | عدوتي",
+      "shots": "10/21",
+      "status": "قيد التوليد"
+    },
+    {
+      "episode": "EP02",
+      "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير",
+      "series": "ENEMY | عدوتي",
+      "shots": "0/21",
+      "status": "قيد التوليد"
+    },
+    {
+      "episode": "EP05",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "ENEMY | عدوتي",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP06",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "ENEMY | عدوتي",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP05",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "ليلى منصور",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP06",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "ليلى منصور",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP05",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "غريمي في المسبح",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP06",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "غريمي في المسبح",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP02",
+      "note": "اتفحصت: 18 ناجح و3 فاشل — مستنية إعادة اللقطات الفاشلة",
+      "series": "ليلى منصور",
+      "shots": "18/21",
+      "status": "قيد التوليد"
+    },
+    {
+      "episode": "EP02",
+      "note": "اتفحصت: 14 ناجح و7 فاشل — مستنية إعادة اللقطات الفاشلة",
+      "series": "غريمي في المسبح",
+      "shots": "14/21",
+      "status": "قيد التوليد"
+    },
+    {
+      "episode": "EP01",
+      "note": "منشورة على يوتيوب",
+      "series": "وصفة الخيانة",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP01",
+      "note": "اتفحصت: 18 ناجح و3 فاشل — مستنية إعادة اللقطات الفاشلة",
+      "series": "سر المقبرة",
+      "shots": "18/21",
+      "status": "قيد التوليد"
+    },
+    {
+      "episode": "EP01",
+      "note": "منشورة على القناة الأجنبية",
+      "series": "THE WITNESS",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP02",
+      "note": "الورق جاهز — مستني التوليد",
+      "series": "THE WITNESS",
+      "shots": "0/21",
+      "status": "مستنية"
+    }
   ],
   "generation": {
-    "status": "شغال كل 15 دقيقة",
-    "last_activity": "فحص يوتيوب نجح — الأرقام زي ما هي: العربية 3 مشتركين و45 فيديو و4486 مشاهدة، الأجنبية 0 و3 و906. آخر نشر: ليلى 7 (الحلقة) 21:46 — الطابور 7 والباقي 18. الحد اليومي 10/10 — أول خانة بتتفتح 23:46."
+    "last_activity": "فحص يوتيوب نجح — العربية 3 مشتركين و46 فيديو (+1) و4486 مشاهدة، الأجنبية 0 و3 و906. آخر نشر: ليلى 7 (الشورت) 23:48 — الطابور 6 والباقي 18. الحد اليومي 10/10 — أول خانة بتتفتح 00:47 (بعد منتصف الليل).",
+    "status": "شغال كل 15 دقيقة"
   }
 }
