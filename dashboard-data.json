@@ -1,13 +1,13 @@
 {
-  "updated_at_eet": "2026-11-30 18:57",
+  "updated_at_eet": "2026-11-30 19:23",
   "channels": {
     "youtube_ar": {
       "name": "Yahya Drama | دراما يحيى",
       "handle": "@yahyadrama",
       "url": "https://www.youtube.com/@yahyadrama",
-      "subs": 2,
+      "subs": 3,
       "videos": 44,
-      "views": 4435
+      "views": 4486
     },
     "youtube_en": {
       "name": "Yahya Drama",
@@ -156,6 +156,6 @@
   ],
   "generation": {
     "status": "شغال كل 15 دقيقة",
-    "last_activity": "اتنشر شورت عدوتي 7 — الطابور 8، والباقي 18. التحديث التلقائي بيتعطل من 17:01 — تحديث يدوي."
+    "last_activity": "القناة العربية بقت 3 مشتركين و4486 مشاهدة — مفيش نشر جديد من 18:57، الطابور 8 والباقي 18."
   }
 }
