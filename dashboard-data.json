@@ -1,159 +1,160 @@
 {
+  "updated_at_eet": "2026-11-30 15:57",
   "channels": {
-    "facebook": {
-      "earnings_30d_usd": 0.1,
-      "followers": 5600,
-      "name": "Mohammed Yehea",
-      "url": "https://www.facebook.com/profile.php?id=100029179912921"
-    },
-    "tiktok": {
-      "followers": 9,
-      "handle": "@yehea_drama",
-      "name": "Yahya Drama | دراما يحيى",
-      "posts": 2,
-      "url": "https://www.tiktok.com/@yehea_drama"
-    },
     "youtube_ar": {
-      "handle": "@yahyadrama",
       "name": "Yahya Drama | دراما يحيى",
-      "subs": 2,
+      "handle": "@yahyadrama",
       "url": "https://www.youtube.com/@yahyadrama",
-      "videos": 42,
+      "subs": 2,
+      "videos": 43,
       "views": 4435
     },
     "youtube_en": {
-      "handle": "@yahyadramaEN",
       "name": "Yahya Drama",
-      "subs": 0,
+      "handle": "@yahyadramaEN",
       "url": "https://www.youtube.com/@yahyadramaEN",
+      "subs": 0,
       "videos": 3,
       "views": 906
+    },
+    "tiktok": {
+      "name": "Yahya Drama | دراما يحيى",
+      "handle": "@yehea_drama",
+      "url": "https://www.tiktok.com/@yehea_drama",
+      "followers": 9,
+      "posts": 2
+    },
+    "facebook": {
+      "name": "Mohammed Yehea",
+      "url": "https://www.facebook.com/profile.php?id=100029179912921",
+      "followers": 5600,
+      "earnings_30d_usd": 0.1
     }
-  },
-  "episodes": [
-    {
-      "episode": "EP03",
-      "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة",
-      "series": "ENEMY | عدوتي",
-      "shots": "16/21",
-      "status": "قيد التوليد"
-    },
-    {
-      "episode": "EP04",
-      "note": "اتفحصت: 10 ناجح و11 فاشل — مستنية إعادة اللقطات الفاشلة",
-      "series": "ENEMY | عدوتي",
-      "shots": "10/21",
-      "status": "قيد التوليد"
-    },
-    {
-      "episode": "EP02",
-      "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير",
-      "series": "ENEMY | عدوتي",
-      "shots": "0/21",
-      "status": "قيد التوليد"
-    },
-    {
-      "episode": "EP05",
-      "note": "الحلقة + الشورت اتنشروا",
-      "series": "ENEMY | عدوتي",
-      "shots": "21/21",
-      "status": "منشورة"
-    },
-    {
-      "episode": "EP06",
-      "note": "الحلقة + الشورت اتنشروا",
-      "series": "ENEMY | عدوتي",
-      "shots": "21/21",
-      "status": "منشورة"
-    },
-    {
-      "episode": "EP05",
-      "note": "الحلقة + الشورت اتنشروا",
-      "series": "ليلى منصور",
-      "shots": "21/21",
-      "status": "منشورة"
-    },
-    {
-      "episode": "EP06",
-      "note": "الحلقة + الشورت اتنشروا",
-      "series": "ليلى منصور",
-      "shots": "21/21",
-      "status": "منشورة"
-    },
-    {
-      "episode": "EP05",
-      "note": "الحلقة + الشورت اتنشروا",
-      "series": "غريمي في المسبح",
-      "shots": "21/21",
-      "status": "منشورة"
-    },
-    {
-      "episode": "EP06",
-      "note": "الحلقة + الشورت اتنشروا",
-      "series": "غريمي في المسبح",
-      "shots": "21/21",
-      "status": "منشورة"
-    },
-    {
-      "episode": "EP02",
-      "note": "اتفحصت: 18 ناجح و3 فاشل — مستنية إعادة اللقطات الفاشلة",
-      "series": "ليلى منصور",
-      "shots": "18/21",
-      "status": "قيد التوليد"
-    },
-    {
-      "episode": "EP02",
-      "note": "اتفحصت: 14 ناجح و7 فاشل — مستنية إعادة اللقطات الفاشلة",
-      "series": "غريمي في المسبح",
-      "shots": "14/21",
-      "status": "قيد التوليد"
-    },
-    {
-      "episode": "EP01",
-      "note": "منشورة على يوتيوب",
-      "series": "وصفة الخيانة",
-      "shots": "21/21",
-      "status": "منشورة"
-    },
-    {
-      "episode": "EP01",
-      "note": "اتفحصت: 18 ناجح و3 فاشل — مستنية إعادة اللقطات الفاشلة",
-      "series": "سر المقبرة",
-      "shots": "18/21",
-      "status": "قيد التوليد"
-    },
-    {
-      "episode": "EP01",
-      "note": "منشورة على القناة الأجنبية",
-      "series": "THE WITNESS",
-      "shots": "21/21",
-      "status": "منشورة"
-    },
-    {
-      "episode": "EP02",
-      "note": "الورق جاهز — مستني التوليد",
-      "series": "THE WITNESS",
-      "shots": "0/21",
-      "status": "مستنية"
-    }
-  ],
-  "generation": {
-    "last_activity": "مفيش DONE.md جديد — آخر فحص 15:41: عدوتي 3 لسه 16/21 (5 لقطات مستنية، REWORK v10 لايف)، عدوتي 4 لسه 10/21 (11 لقطة مستنية، REWORK v4 لايف)، عدوتي 2 مستني إعادة رفع اللقطات الصامتة. الأولوية الجديدة: مسلسل عربي إثارة «الغرفة 307» — قايمته والصور جاهزة، التوليد لسه مابدأش.",
-    "status": "شغال كل 15 دقيقة"
   },
   "publishing": {
-    "backlog_remaining": 18,
+    "queue_count": 9,
     "daily_limit": "10/10",
-    "next_slot_eet": "15:45",
+    "next_slot_eet": "16:45",
     "published_today": [
       "ENEMY EP06 — الحلقة",
       "ENEMY EP06 — الشورت",
       "ليلى منصور EP06 — الحلقة",
       "ليلى منصور EP06 — الشورت",
       "غريمي في المسبح EP06 — الحلقة",
-      "غريمي في المسبح EP06 — الشورت"
+      "غريمي في المسبح EP06 — الشورت",
+      "ENEMY EP07 — الحلقة"
     ],
-    "queue_count": 10
+    "backlog_remaining": 18
   },
-  "updated_at_eet": "2026-11-30 15:41"
+  "episodes": [
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP03",
+      "status": "قيد التوليد",
+      "shots": "16/21",
+      "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة"
+    },
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP04",
+      "status": "قيد التوليد",
+      "shots": "10/21",
+      "note": "اتفحصت: 10 ناجح و11 فاشل — مستنية إعادة اللقطات الفاشلة"
+    },
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP02",
+      "status": "قيد التوليد",
+      "shots": "0/21",
+      "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير"
+    },
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP05",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP06",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "ليلى منصور",
+      "episode": "EP05",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "ليلى منصور",
+      "episode": "EP06",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "غريمي في المسبح",
+      "episode": "EP05",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "غريمي في المسبح",
+      "episode": "EP06",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "ليلى منصور",
+      "episode": "EP02",
+      "status": "قيد التوليد",
+      "shots": "18/21",
+      "note": "اتفحصت: 18 ناجح و3 فاشل — مستنية إعادة اللقطات الفاشلة"
+    },
+    {
+      "series": "غريمي في المسبح",
+      "episode": "EP02",
+      "status": "قيد التوليد",
+      "shots": "14/21",
+      "note": "اتفحصت: 14 ناجح و7 فاشل — مستنية إعادة اللقطات الفاشلة"
+    },
+    {
+      "series": "وصفة الخيانة",
+      "episode": "EP01",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "منشورة على يوتيوب"
+    },
+    {
+      "series": "سر المقبرة",
+      "episode": "EP01",
+      "status": "قيد التوليد",
+      "shots": "18/21",
+      "note": "اتفحصت: 18 ناجح و3 فاشل — مستنية إعادة اللقطات الفاشلة"
+    },
+    {
+      "series": "THE WITNESS",
+      "episode": "EP01",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "منشورة على القناة الأجنبية"
+    },
+    {
+      "series": "THE WITNESS",
+      "episode": "EP02",
+      "status": "مستنية",
+      "shots": "0/21",
+      "note": "الورق جاهز — مستني التوليد"
+    }
+  ],
+  "generation": {
+    "status": "شغال كل 15 دقيقة",
+    "last_activity": "مفيش DONE.md جديد — آخر فحص 15:57: عدوتي 3 لسه 16/21 (5 لقطات مستنية، REWORK v10 لايف)، عدوتي 4 لسه 10/21 (11 لقطة مستنية، REWORK v4 لايف)، عدوتي 2 مستني إعادة رفع اللقطات الصامتة. اتنشرت عدوتي 7 النهاردة. الأولوية الجديدة: مسلسل عربي إثارة «الغرفة 307» — قايمته والصور جاهزة، التوليد لسه مابدأش."
+  }
 }
