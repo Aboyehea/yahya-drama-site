@@ -1,60 +1,40 @@
 {
+ "updated_at_eet": "2026-12-02 09:22",
  "channels": {
-  "facebook": {
-   "earnings_30d_usd": 0.1,
-   "followers": 5600,
-   "name": "Mohammed Yehea",
-   "url": "https://www.facebook.com/profile.php?id=100029179912921"
-  },
-  "tiktok": {
-   "followers": 10,
-   "handle": "@yehea_drama",
-   "name": "Yahya Drama | دراما يحيى",
-   "posts": 12,
-   "url": "https://www.tiktok.com/@yehea_drama"
-  },
   "youtube_ar": {
-   "handle": "@yahyadrama",
    "name": "Yahya Drama | دراما يحيى",
-   "subs": 3,
+   "handle": "@yahyadrama",
    "url": "https://www.youtube.com/@yahyadrama",
+   "subs": 3,
    "videos": 59,
    "views": 4941
   },
   "youtube_en": {
-   "handle": "@yahyadramaEN",
    "name": "Yahya Drama",
-   "subs": 0,
+   "handle": "@yahyadramaEN",
    "url": "https://www.youtube.com/@yahyadramaEN",
+   "subs": 0,
    "videos": 5,
    "views": 905
+  },
+  "tiktok": {
+   "name": "Yahya Drama | دراما يحيى",
+   "handle": "@yehea_drama",
+   "url": "https://www.tiktok.com/@yehea_drama",
+   "followers": 10,
+   "posts": 12
+  },
+  "facebook": {
+   "name": "Mohammed Yehea",
+   "url": "https://www.facebook.com/profile.php?id=100029179912921",
+   "followers": 5600,
+   "earnings_30d_usd": 0.1
   }
  },
- "episodes": [
-  {"episode": "EP03", "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة", "series": "ENEMY | عدوتي", "shots": "16/21", "status": "قيد التوليد"},
-  {"episode": "EP04", "note": "اتفحصت: 13 ناجح و8 فاشل — مستنية إعادة اللقطات الفاشلة", "series": "ENEMY | عدوتي", "shots": "13/21", "status": "قيد التوليد"},
-  {"episode": "EP02", "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير", "series": "ENEMY | عدوتي", "shots": "0/21", "status": "قيد التوليد"},
-  {"episode": "EP05", "note": "الحلقة + الشورت اتنشروا", "series": "ENEMY | عدوتي", "shots": "21/21", "status": "منشورة"},
-  {"episode": "EP06", "note": "الحلقة + الشورت اتنشروا", "series": "ENEMY | عدوتي", "shots": "21/21", "status": "منشورة"},
-  {"episode": "EP05", "note": "الحلقة + الشورت اتنشروا", "series": "ليلى منصور", "shots": "21/21", "status": "منشورة"},
-  {"episode": "EP06", "note": "الحلقة + الشورت اتنشروا", "series": "ليلى منصور", "shots": "21/21", "status": "منشورة"},
-  {"episode": "EP05", "note": "الحلقة + الشورت اتنشروا", "series": "غريمي في المسبح", "shots": "21/21", "status": "منشورة"},
-  {"episode": "EP06", "note": "الحلقة + الشورت اتنشروا", "series": "غريمي في المسبح", "shots": "21/21", "status": "منشورة"},
-  {"episode": "EP02", "note": "اتفحصت: 20 ناجح و1 فاشل — مستنية إعادة اللقطات الفاشلة", "series": "ليلى منصور", "shots": "20/21", "status": "قيد التوليد"},
-  {"episode": "EP02", "note": "الحلقة + الشورت في الطابور — هيتنشروا على يوتيوب وتيك توك", "series": "غريمي في المسبح", "shots": "21/21", "status": "في الطابور"},
-  {"episode": "EP01", "note": "منشورة على يوتيوب", "series": "وصفة الخيانة", "shots": "21/21", "status": "منشورة"},
-  {"episode": "EP01", "note": "الحلقة + الشورت اتنشروا", "series": "سر المقبرة", "shots": "21/21", "status": "منشورة"},
-  {"episode": "EP01", "note": "منشورة على القناة الأجنبية", "series": "THE WITNESS", "shots": "21/21", "status": "منشورة"},
-  {"episode": "EP02", "note": "اختبار الحوار v3 اتولد وعدّى الفحص البصري — مستني باقي اللقطات 02-07", "series": "THE WITNESS", "shots": "1/21", "status": "قيد التوليد"}
- ],
- "generation": {
-  "last_activity": "فحص 09:05: مفيش تغيير من 08:53 — الطابور 19، المنشور النهاردة 15، الباقي في المخزون 10. كل أحكام DONE.md اتأكدت طازة من جيت هاب (كل الـSHA زي ما هي: عدوتي EP03 4ff6e294، EP04 e3b48eb3، EP02 لسه نسخة السرد القديمة bca9c727 — الحكم عليها باطل وSTATUS.md بيقول 0 لقطات حوار والبديل صامت + دبلجة؛ ليلى EP02 نسخة الحوار 7898b245؛ المسبح EP02 نسخة الحوار ff57e383؛ المقبرة EP01 نسخة الحوار 6fc33b6f؛ WITNESS EP02 لسه من غير DONE.md ولقطة واحدة). HEAD العربي اتغير 3a6cfeb4 ← 358194f3 (كوميت جديد) بس مفيش DONE.md اتغيرت. أرقام يوتيوب اتأكدت من الـAPI: عربي 3 مشتركين / 59 فيديو / 4941 مشاهدة، أجنبي 0 / 5 / 905. تيك توك لايف: 10 متابعين و12 فيديو. فيسبوك: مفيش مصدر لايف — اتحفظ آخر رقم معروف 5600.",
-  "status": "شغال كل 15 دقيقة"
- },
  "publishing": {
-  "backlog_remaining": 10,
+  "queue_count": 19,
   "daily_limit": "10/10",
-  "next_slot_eet": "10:00",
+  "next_slot_eet": "09:45",
   "published_today": [
    "غريمي في المسبح سرق قلبي — الحلقة 7: السباق النضيف",
    "غريمي في المسبح سرق قلبي — الحلقة 7: سألته قدام الكل",
@@ -72,7 +52,27 @@
    "The Contract Heir — Episode 1: Ninety Days (Short version — 11 of 21 shots)",
    "The Contract Heir — Episode 1: He's Crashing (Short version)"
   ],
-  "queue_count": 19
+  "backlog_remaining": 10
  },
- "updated_at_eet": "2026-12-02 09:05"
+ "episodes": [
+  {"series": "ENEMY | عدوتي", "episode": "EP03", "status": "قيد التوليد", "shots": "16/21", "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة"},
+  {"series": "ENEMY | عدوتي", "episode": "EP04", "status": "قيد التوليد", "shots": "13/21", "note": "اتفحصت: 13 ناجح و8 فاشل — مستنية إعادة اللقطات الفاشلة"},
+  {"series": "ENEMY | عدوتي", "episode": "EP02", "status": "قيد التوليد", "shots": "0/21", "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير"},
+  {"series": "ENEMY | عدوتي", "episode": "EP05", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
+  {"series": "ENEMY | عدوتي", "episode": "EP06", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
+  {"series": "ليلى منصور", "episode": "EP05", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
+  {"series": "ليلى منصور", "episode": "EP06", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
+  {"series": "غريمي في المسبح", "episode": "EP05", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
+  {"series": "غريمي في المسبح", "episode": "EP06", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
+  {"series": "ليلى منصور", "episode": "EP02", "status": "قيد التوليد", "shots": "20/21", "note": "اتفحصت: 20 ناجح و1 فاشل — مستنية إعادة اللقطات الفاشلة"},
+  {"series": "غريمي في المسبح", "episode": "EP02", "status": "في الطابور", "shots": "21/21", "note": "الحلقة + الشورت في الطابور — هيتنشروا على يوتيوب وتيك توك"},
+  {"series": "وصفة الخيانة", "episode": "EP01", "status": "منشورة", "shots": "21/21", "note": "منشورة على يوتيوب"},
+  {"series": "سر المقبرة", "episode": "EP01", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
+  {"series": "THE WITNESS", "episode": "EP01", "status": "منشورة", "shots": "21/21", "note": "منشورة على القناة الأجنبية"},
+  {"series": "THE WITNESS", "episode": "EP02", "status": "قيد التوليد", "shots": "1/21", "note": "اختبار الحوار v3 اتولد وعدّى الفحص البصري — مستني باقي اللقطات 02-07"}
+ ],
+ "generation": {
+  "status": "شغال كل 15 دقيقة",
+  "last_activity": "فحص 09:22: مفيش تغيير من 09:05 — الطابور 19، المنشور النهاردة 15، الباقي في المخزون 10. كل أحكام DONE.md اتأكدت طازة من جيت هاب (كل الـSHA زي ما هي: عدوتي EP03 4ff6e294، EP04 e3b48eb3، EP02 لسه نسخة السرد القديمة bca9c727 — الحكم عليها باطل وSTATUS.md اتقري لايف وأكد 0 لقطات حوار والبديل صامت + دبلجة؛ ليلى EP02 نسخة الحوار 7898b245؛ المسبح EP02 نسخة الحوار ff57e383؛ المقبرة EP01 نسخة الحوار 6fc33b6f؛ WITNESS EP02 لسه من غير DONE.md ولقطة واحدة). أرقام يوتيوب اتأكدت من الـAPI: عربي 3 مشتركين / 59 فيديو / 4941 مشاهدة، أجنبي 0 / 5 / 905 (قراءة 906 مرة واحدة كانت وميض API واتأكدت 905 في القراءة التانية). تيك توك لايف: 10 متابعين و12 فيديو. فيسبوك: مفيش مصدر لايف — اتحفظ آخر رقم معروف 5600. معاد الرفع الجاي اتصحح لـ09:45 حسب موعد كرون الرفع الفعلي (كان 10:00)."
+ }
 }
