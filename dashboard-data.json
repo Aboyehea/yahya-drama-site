@@ -1,1 +1,155 @@
-{"channels": {"facebook": {"earnings_30d_usd": 0.1, "followers": 5600, "name": "Mohammed Yehea", "url": "https://www.facebook.com/profile.php?id=100029179912921"}, "tiktok": {"followers": 10, "handle": "@yehea_drama", "name": "Yahya Drama | دراما يحيى", "posts": 13, "url": "https://www.tiktok.com/@yehea_drama"}, "youtube_ar": {"handle": "@yahyadrama", "name": "Yahya Drama | دراما يحيى", "subs": 4, "url": "https://www.youtube.com/@yahyadrama", "videos": 63, "views": 5044}, "youtube_en": {"handle": "@yahyadramaEN", "name": "Yahya Drama", "subs": 0, "url": "https://www.youtube.com/@yahyadramaEN", "videos": 7, "views": 966}}, "episodes": [{"episode": "EP03", "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة", "series": "ENEMY | عدوتي", "shots": "16/21", "status": "قيد التوليد"}, {"episode": "EP04", "note": "اتفحصت: 13 ناجح و8 فاشل — مستنية إعادة اللقطات الفاشلة", "series": "ENEMY | عدوتي", "shots": "13/21", "status": "قيد التوليد"}, {"episode": "EP02", "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير", "series": "ENEMY | عدوتي", "shots": "0/21", "status": "قيد التوليد"}, {"episode": "EP05", "note": "الحلقة + الشورت اتنشروا", "series": "ENEMY | عدوتي", "shots": "21/21", "status": "منشورة"}, {"episode": "EP06", "note": "الحلقة + الشورت اتنشروا", "series": "ENEMY | عدوتي", "shots": "21/21", "status": "منشورة"}, {"episode": "EP05", "note": "الحلقة + الشورت اتنشروا", "series": "ليلى منصور", "shots": "21/21", "status": "منشورة"}, {"episode": "EP06", "note": "الحلقة + الشورت اتنشروا", "series": "ليلى منصور", "shots": "21/21", "status": "منشورة"}, {"episode": "EP05", "note": "الحلقة + الشورت اتنشروا", "series": "غريمي في المسبح", "shots": "21/21", "status": "منشورة"}, {"episode": "EP06", "note": "الحلقة + الشورت اتنشروا", "series": "غريمي في المسبح", "shots": "21/21", "status": "منشورة"}, {"episode": "EP02", "note": "اتفحصت: 20 ناجح و1 فاشل — مستنية إعادة اللقطات الفاشلة", "series": "ليلى منصور", "shots": "20/21", "status": "قيد التوليد"}, {"episode": "EP02", "note": "الحلقة + الشورت في الطابور — هيتنشروا على يوتيوب وتيك توك", "series": "غريمي في المسبح", "shots": "21/21", "status": "في الطابور"}, {"episode": "EP01", "note": "منشورة على يوتيوب", "series": "وصفة الخيانة", "shots": "21/21", "status": "منشورة"}, {"episode": "EP01", "note": "الحلقة + الشورت اتنشروا", "series": "سر المقبرة", "shots": "21/21", "status": "منشورة"}, {"episode": "EP01", "note": "منشورة على القناة الأجنبية", "series": "THE WITNESS", "shots": "21/21", "status": "منشورة"}, {"episode": "EP02", "note": "لقطة 02 المحاولة الأولى فشلت (عمودية + شاشة لابتوب فيها صور) — محاولة تانية واحدة بس فاضلة، وباقي اللقطات 03-07 لسه", "series": "THE WITNESS", "shots": "1/21", "status": "قيد التوليد"}], "generation": {"last_activity": "فحص 03:01: مفيش تغيير — الطابور 15، المنشور النهاردة 2 (المسبح الحلقة 9 الشورت 00:45 + الغرفة 307 الحلقة 1 01:46)، الباقي في المخزون 10، النشر الجاي 03:45. يوتيوب عربي لايف بالـAPI: 4 مشتركين / 63 فيديو / 5044 مشاهدة. يوتيوب أجنبي: الـAPI فشل للمرة التانية على التوالي (invalid_grant — التوكن منتهي/ملغي) — اتحفظ آخر رقم معروف 0 / 7 / 966. تيك توك لايف: 10 متابعين و13 فيديو. كل أحكام DONE.md طازة بالـSHA واتأكدت (عدوتي EP03 4ff6e294 — 16/21، EP04 e3b48eb3 — 13/21، ليلى EP02 نسخة الحوار 7898b245 — 20/21، المسبح EP02 نسخة الحوار ff57e383 نظيفة بس لسه في الطابور، المقبرة EP01 نسخة الحوار 6fc33b6f نظيفة بس منشورة أصلًا، عدوتي EP02 نسخة السرد bca9c727 — الحكم باطل والـSTATUS بيأكد اللقطات الصامتة + الدبلجة، WITNESS EP02 لسه لقطة واحدة — مفيش DONE.md ولا STATUS.md). فيسبوك: مفيش مصدر لايف — اتحفظ آخر رقم معروف 5600.", "status": "شغال كل 15 دقيقة"}, "publishing": {"backlog_remaining": 10, "daily_limit": "10/10", "next_slot_eet": "03:45", "published_today": ["غريمي في المسبح سرق قلبي — الحلقة 9: الظرف جه لآدم", "الغرفة 307 — الحلقة 1: الليلة اللي مش فاكرها"], "queue_count": 15}, "updated_at_eet": "2026-12-03 03:01"}
+{
+  "channels": {
+    "facebook": {
+      "earnings_30d_usd": 0.1,
+      "followers": 5600,
+      "name": "Mohammed Yehea",
+      "url": "https://www.facebook.com/profile.php?id=100029179912921"
+    },
+    "tiktok": {
+      "followers": 10,
+      "handle": "@yehea_drama",
+      "name": "Yahya Drama | دراما يحيى",
+      "posts": 13,
+      "url": "https://www.tiktok.com/@yehea_drama"
+    },
+    "youtube_ar": {
+      "handle": "@yahyadrama",
+      "name": "Yahya Drama | دراما يحيى",
+      "subs": 4,
+      "url": "https://www.youtube.com/@yahyadrama",
+      "videos": 63,
+      "views": 5044
+    },
+    "youtube_en": {
+      "handle": "@yahyadramaEN",
+      "name": "Yahya Drama",
+      "subs": 0,
+      "url": "https://www.youtube.com/@yahyadramaEN",
+      "videos": 7,
+      "views": 966
+    }
+  },
+  "episodes": [
+    {
+      "episode": "EP03",
+      "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة",
+      "series": "ENEMY | عدوتي",
+      "shots": "16/21",
+      "status": "قيد التوليد"
+    },
+    {
+      "episode": "EP04",
+      "note": "اتفحصت: 13 ناجح و8 فاشل — مستنية إعادة اللقطات الفاشلة",
+      "series": "ENEMY | عدوتي",
+      "shots": "13/21",
+      "status": "قيد التوليد"
+    },
+    {
+      "episode": "EP02",
+      "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير",
+      "series": "ENEMY | عدوتي",
+      "shots": "0/21",
+      "status": "قيد التوليد"
+    },
+    {
+      "episode": "EP05",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "ENEMY | عدوتي",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP06",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "ENEMY | عدوتي",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP05",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "ليلى منصور",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP06",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "ليلى منصور",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP05",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "غريمي في المسبح",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP06",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "غريمي في المسبح",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP02",
+      "note": "اتفحصت: 20 ناجح و1 فاشل — مستنية إعادة اللقطات الفاشلة",
+      "series": "ليلى منصور",
+      "shots": "20/21",
+      "status": "قيد التوليد"
+    },
+    {
+      "episode": "EP02",
+      "note": "الحلقة + الشورت في الطابور — هيتنشروا على يوتيوب وتيك توك",
+      "series": "غريمي في المسبح",
+      "shots": "21/21",
+      "status": "في الطابور"
+    },
+    {
+      "episode": "EP01",
+      "note": "منشورة على يوتيوب",
+      "series": "وصفة الخيانة",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP01",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "سر المقبرة",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP01",
+      "note": "منشورة على القناة الأجنبية",
+      "series": "THE WITNESS",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP02",
+      "note": "لقطة 02 المحاولة الأولى فشلت (عمودية + شاشة لابتوب فيها صور) — محاولة تانية واحدة بس فاضلة، وباقي اللقطات 03-07 لسه",
+      "series": "THE WITNESS",
+      "shots": "1/21",
+      "status": "قيد التوليد"
+    }
+  ],
+  "generation": {
+    "last_activity": "فحص 03:19: مفيش تغيير — الطابور 15، المنشور النهاردة 2 (المسبح الحلقة 9 الشورت 00:45 + الغرفة 307 الحلقة 1 01:46)، الباقي في المخزون 10، النشر الجاي 03:45. يوتيوب عربي لايف بالـAPI: 4 مشتركين / 63 فيديو / 5044 مشاهدة. يوتيوب أجنبي: الـAPI فشل للمرة التالتة على التوالي (invalid_grant — التوكن منتهي/ملغي) — اتحفظ آخر رقم معروف 0 / 7 / 966. تيك توك لايف: 10 متابعين و13 فيديو. كل أحكام DONE.md طازة بالـSHA واتأكدت (عدوتي EP03 4ff6e294 — 16/21، EP04 e3b48eb3 — 13/21، ليلى EP02 نسخة الحوار 7898b245 — 20/21، المسبح EP02 نسخة الحوار ff57e383 نظيفة بس لسه في الطابور، المقبرة EP01 نسخة الحوار 6fc33b6f نظيفة بس منشورة أصلًا، عدوتي EP02 نسخة السرد bca9c727 — الحكم باطل والـSTATUS بيأكد اللقطات الصامتة + الدبلجة، WITNESS EP02 لسه لقطة واحدة — مفيش DONE.md ولا STATUS.md). فيسبوك: مفيش مصدر لايف — اتحفظ آخر رقم معروف 5600.",
+    "status": "شغال كل 15 دقيقة"
+  },
+  "publishing": {
+    "backlog_remaining": 10,
+    "daily_limit": "10/10",
+    "next_slot_eet": "03:45",
+    "published_today": [
+      "غريمي في المسبح سرق قلبي — الحلقة 9: الظرف جه لآدم",
+      "الغرفة 307 — الحلقة 1: الليلة اللي مش فاكرها"
+    ],
+    "queue_count": 15
+  },
+  "updated_at_eet": "2026-12-03 03:19"
+}
