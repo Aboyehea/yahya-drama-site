@@ -1,152 +1,152 @@
 {
- "channels": {
-  "facebook": {
-   "earnings_30d_usd": 0.1,
-   "followers": 5600,
-   "name": "Mohammed Yehea",
-   "url": "https://www.facebook.com/profile.php?id=100029179912921"
+  "channels": {
+    "facebook": {
+      "earnings_30d_usd": 0.1,
+      "followers": 5600,
+      "name": "Mohammed Yehea",
+      "url": "https://www.facebook.com/profile.php?id=100029179912921"
+    },
+    "tiktok": {
+      "followers": 11,
+      "handle": "@yehea_drama",
+      "name": "Yahya Drama | دراما يحيى",
+      "posts": 16,
+      "url": "https://www.tiktok.com/@yehea_drama"
+    },
+    "youtube_ar": {
+      "handle": "@yahyadrama",
+      "name": "Yahya Drama | دراما يحيى",
+      "subs": 4,
+      "url": "https://www.youtube.com/@yahyadrama",
+      "videos": 74,
+      "views": 5531
+    },
+    "youtube_en": {
+      "handle": "@yahyadramaEN",
+      "name": "Yahya Drama",
+      "subs": 5,
+      "url": "https://www.youtube.com/@yahyadramaEN",
+      "videos": 13,
+      "views": 4259
+    }
   },
-  "tiktok": {
-   "followers": 11,
-   "handle": "@yehea_drama",
-   "name": "Yahya Drama | دراما يحيى",
-   "posts": 16,
-   "url": "https://www.tiktok.com/@yehea_drama"
+  "episodes": [
+    {
+      "episode": "EP03",
+      "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة",
+      "series": "ENEMY | عدوتي",
+      "shots": "16/21",
+      "status": "قيد التوليد"
+    },
+    {
+      "episode": "EP04",
+      "note": "اتفحصت: 17 ناجح و4 فاشل — مستنية إعادة اللقطات الفاشلة",
+      "series": "ENEMY | عدوتي",
+      "shots": "17/21",
+      "status": "قيد التوليد"
+    },
+    {
+      "episode": "EP02",
+      "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير",
+      "series": "ENEMY | عدوتي",
+      "shots": "0/21",
+      "status": "قيد التوليد"
+    },
+    {
+      "episode": "EP05",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "ENEMY | عدوتي",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP06",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "ENEMY | عدوتي",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP05",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "ليلى منصور",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP06",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "ليلى منصور",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP02",
+      "note": "اتفحصت: 20 ناجح و1 فاشل — مستنية إعادة اللقطات الفاشلة",
+      "series": "ليلى منصور",
+      "shots": "20/21",
+      "status": "قيد التوليد"
+    },
+    {
+      "episode": "EP05",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "غريمي في المسبح",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP06",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "غريمي في المسبح",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP02",
+      "note": "الحلقة + الشورت اتنشروا",
+      "series": "غريمي في المسبح",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP01",
+      "note": "منشورة على يوتيوب",
+      "series": "وصفة الخيانة",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP01",
+      "note": "منشورة على القناة الأجنبية",
+      "series": "سر المقبرة",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP01",
+      "note": "منشورة على القناة الأجنبية",
+      "series": "THE WITNESS",
+      "shots": "21/21",
+      "status": "منشورة"
+    },
+    {
+      "episode": "EP02",
+      "note": "اتنشرت على القناة الأجنبية",
+      "series": "THE WITNESS",
+      "shots": "21/21",
+      "status": "منشورة"
+    }
+  ],
+  "generation": {
+    "last_activity": "تصحيح 09:58: عدوتي EP04 رجعت 17/21 — اللقطة 9 مقبولة من فحص 8 ديسمبر (4 لقطات فاشلة بس: 16 و17 و18 و20). باقي الأرقام زي ما هي: الأجنبية 4259 مشاهدة، تيك توك 11 متابع و16 بوست، الطابور 10 والباقي في المخزون 4، ومفيش حاجة اتنشرت النهاردة لسه.",
+    "status": "شغال كل 15 دقيقة"
   },
-  "youtube_ar": {
-   "handle": "@yahyadrama",
-   "name": "Yahya Drama | دراما يحيى",
-   "subs": 4,
-   "url": "https://www.youtube.com/@yahyadrama",
-   "videos": 74,
-   "views": 5531
+  "publishing": {
+    "backlog_remaining": 4,
+    "daily_limit": "6/10",
+    "next_slot_eet": "16:45",
+    "published_today": [],
+    "queue_count": 10
   },
-  "youtube_en": {
-   "handle": "@yahyadramaEN",
-   "name": "Yahya Drama",
-   "subs": 5,
-   "url": "https://www.youtube.com/@yahyadramaEN",
-   "videos": 13,
-   "views": 4259
-  }
- },
- "episodes": [
-  {
-   "episode": "EP03",
-   "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة",
-   "series": "ENEMY | عدوتي",
-   "shots": "16/21",
-   "status": "قيد التوليد"
-  },
-  {
-   "episode": "EP04",
-   "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة",
-   "series": "ENEMY | عدوتي",
-   "shots": "16/21",
-   "status": "قيد التوليد"
-  },
-  {
-   "episode": "EP02",
-   "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير",
-   "series": "ENEMY | عدوتي",
-   "shots": "0/21",
-   "status": "قيد التوليد"
-  },
-  {
-   "episode": "EP05",
-   "note": "الحلقة + الشورت اتنشروا",
-   "series": "ENEMY | عدوتي",
-   "shots": "21/21",
-   "status": "منشورة"
-  },
-  {
-   "episode": "EP06",
-   "note": "الحلقة + الشورت اتنشروا",
-   "series": "ENEMY | عدوتي",
-   "shots": "21/21",
-   "status": "منشورة"
-  },
-  {
-   "episode": "EP05",
-   "note": "الحلقة + الشورت اتنشروا",
-   "series": "ليلى منصور",
-   "shots": "21/21",
-   "status": "منشورة"
-  },
-  {
-   "episode": "EP06",
-   "note": "الحلقة + الشورت اتنشروا",
-   "series": "ليلى منصور",
-   "shots": "21/21",
-   "status": "منشورة"
-  },
-  {
-   "episode": "EP02",
-   "note": "اتفحصت: 20 ناجح و1 فاشل — مستنية إعادة اللقطات الفاشلة",
-   "series": "ليلى منصور",
-   "shots": "20/21",
-   "status": "قيد التوليد"
-  },
-  {
-   "episode": "EP05",
-   "note": "الحلقة + الشورت اتنشروا",
-   "series": "غريمي في المسبح",
-   "shots": "21/21",
-   "status": "منشورة"
-  },
-  {
-   "episode": "EP06",
-   "note": "الحلقة + الشورت اتنشروا",
-   "series": "غريمي في المسبح",
-   "shots": "21/21",
-   "status": "منشورة"
-  },
-  {
-   "episode": "EP02",
-   "note": "الحلقة + الشورت اتنشروا",
-   "series": "غريمي في المسبح",
-   "shots": "21/21",
-   "status": "منشورة"
-  },
-  {
-   "episode": "EP01",
-   "note": "منشورة على يوتيوب",
-   "series": "وصفة الخيانة",
-   "shots": "21/21",
-   "status": "منشورة"
-  },
-  {
-   "episode": "EP01",
-   "note": "منشورة على القناة الأجنبية",
-   "series": "سر المقبرة",
-   "shots": "21/21",
-   "status": "منشورة"
-  },
-  {
-   "episode": "EP01",
-   "note": "منشورة على القناة الأجنبية",
-   "series": "THE WITNESS",
-   "shots": "21/21",
-   "status": "منشورة"
-  },
-  {
-   "episode": "EP02",
-   "note": "اتنشرت على القناة الأجنبية",
-   "series": "THE WITNESS",
-   "shots": "21/21",
-   "status": "منشورة"
-  }
- ],
- "generation": {
-  "last_activity": "فحص 09:49: عدوتي EP04 اتصححت من 17/21 لـ 16/21 حسب حكم الفحص (5 لقطات فاشلة مش 4) — باقي الحلقات زي ما هي. الأجنبية لسه 4259 مشاهدة، تيك توك 11 متابع و16 بوست، الطابور 10 والباقي في المخزون 4، ومفيش حاجة اتنشرت النهاردة لسه. العربي لسه فاشل (خطأ 400 في التوكن المنتهي — الفحص الفاشل رقم 35 ورا بعض) فاحتفظنا بآخر أرقام معروفة.",
-  "status": "شغال كل 15 دقيقة"
- },
- "publishing": {
-  "backlog_remaining": 4,
-  "daily_limit": "6/10",
-  "next_slot_eet": "16:45",
-  "published_today": [],
-  "queue_count": 10
- },
- "updated_at_eet": "2026-12-09 09:49"
+  "updated_at_eet": "2026-12-09 09:58"
 }
