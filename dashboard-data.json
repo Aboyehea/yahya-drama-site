@@ -1,5 +1,5 @@
 {
-  "updated_at_eet": "2026-12-16 00:48",
+  "updated_at_eet": "2026-12-16 01:03",
   "channels": {
     "youtube_ar": {
       "name": "Yahya Drama | دراما يحيى",
@@ -13,9 +13,9 @@
       "name": "Yahya Drama",
       "handle": "@yahyadramaEN",
       "url": "https://www.youtube.com/@yahyadramaEN",
-      "subs": 5,
-      "videos": 13,
-      "views": 4380
+      "subs": 6,
+      "videos": 16,
+      "views": 4531
     },
     "tiktok": {
       "name": "Yahya Drama | دراما يحيى",
@@ -32,10 +32,12 @@
     }
   },
   "publishing": {
-    "queue_count": 12,
+    "queue_count": 11,
     "daily_limit": "6/10",
     "next_slot_eet": "19:00",
-    "published_today": [],
+    "published_today": [
+      "THE WITNESS — Episode 4: The Offer"
+    ],
     "backlog_remaining": 0
   },
   "episodes": [
@@ -147,6 +149,6 @@
   ],
   "generation": {
     "status": "شغال كل 15 دقيقة",
-    "last_activity": "تحديث 2026-12-16 00:48: يوتيوب العربي 6038 مشاهدة و5 مشتركين و84 فيديو (قراءة حية، بدون تغيير)؛ الأجنبية قراءة الـ API فشلت HTTP 400 تاني فاحتفظنا بآخر قيمة مؤكدة (5 و13 و4380)؛ تيك توك 13 متابع و18 فيديو (قراءة حية). الطابور 12، والباكلوج 0، ومنشورات النهاردة فاضية، وحالات الحلقات ثابتة بعد مطابقة DONE.md."
+    "last_activity": "تحديث 2026-12-16 01:03: يوتيوب العربي 6038 مشاهدة و5 مشتركين و84 فيديو (قراءة حية، بدون تغيير)؛ الأجنبية رجعت قراءة الـ API: 6 مشتركين و16 فيديو و4531 مشاهدة (قراءتين متطابقتين في نفس التشغيل)؛ تيك توك 13 متابع و18 فيديو (قراءة حية). الطابور 11 بعد نشر THE WITNESS الحلقة 4 النهاردة، والباكلوج 0، وحالات الحلقات ثابتة بعد مطابقة DONE.md."
   }
 }
