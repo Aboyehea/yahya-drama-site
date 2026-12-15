@@ -1,5 +1,5 @@
 {
-  "updated_at_eet": "2026-12-16 01:33",
+  "updated_at_eet": "2026-12-16 01:50",
   "channels": {
     "youtube_ar": {
       "name": "Yahya Drama | دراما يحيى",
@@ -14,7 +14,7 @@
       "handle": "@yahyadramaEN",
       "url": "https://www.youtube.com/@yahyadramaEN",
       "subs": 6,
-      "videos": 16,
+      "videos": 17,
       "views": 4531
     },
     "tiktok": {
@@ -32,11 +32,12 @@
     }
   },
   "publishing": {
-    "queue_count": 11,
+    "queue_count": 10,
     "daily_limit": "6/10",
     "next_slot_eet": "19:00",
     "published_today": [
-      "THE WITNESS — Episode 4: The Offer"
+      "THE WITNESS — Episode 4: The Offer",
+      "THE WITNESS — Episode 4: Reyes Holdings. Of course."
     ],
     "backlog_remaining": 0
   },
@@ -149,6 +150,6 @@
   ],
   "generation": {
     "status": "شغال كل 15 دقيقة",
-    "last_activity": "تحديث 2026-12-16 01:33: يوتيوب العربي 6038 مشاهدة و5 مشتركين و84 فيديو (قراءة حية، بدون تغيير)؛ الأجنبية 6 مشتركين و16 فيديو و4531 مشاهدة (قراءة حية، بدون تغيير)؛ تيك توك 13 متابع و18 فيديو (قراءة حية). الطابور 11 بعد نشر THE WITNESS الحلقة 4 النهاردة، والباكلوج 0، وحالات الحلقات ثابتة بعد مطابقة DONE.md."
+    "last_activity": "تحديث 2026-12-16 01:50: اتنشر شورت THE WITNESS الحلقة 4، فالقناة الأجنبية بقت 17 فيديو و6 مشتركين و4531 مشاهدة (قراءة حية)؛ يوتيوب العربي 6038 مشاهدة و5 مشتركين و84 فيديو (قراءة حية، بدون تغيير)؛ تيك توك 13 متابع و18 فيديو (قراءة حية). الطابور 10، والباكلوج 0، وحالات الحلقات ثابتة بعد مطابقة DONE.md."
   }
 }
