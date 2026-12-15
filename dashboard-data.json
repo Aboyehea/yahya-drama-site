@@ -1,28 +1,155 @@
 {
-  "updated_at_eet": "2026-12-15 12:18",
+  "updated_at_eet": "2026-12-15 12:32",
   "channels": {
-    "youtube_ar": {"name": "Yahya Drama | دراما يحيى", "handle": "@yahyadrama", "url": "https://www.youtube.com/@yahyadrama", "subs": 5, "videos": 84, "views": 6026},
-    "youtube_en": {"name": "Yahya Drama", "handle": "@yahyadramaEN", "url": "https://www.youtube.com/@yahyadramaEN", "subs": 5, "videos": 13, "views": 4380},
-    "tiktok": {"name": "Yahya Drama | دراما يحيى", "handle": "@yehea_drama", "url": "https://www.tiktok.com/@yehea_drama", "followers": 13, "posts": 18},
-    "facebook": {"name": "Mohammed Yehea", "url": "https://www.facebook.com/profile.php?id=100029179912921", "followers": 5600, "earnings_30d_usd": 0.1}
+    "youtube_ar": {
+      "name": "Yahya Drama | دراما يحيى",
+      "handle": "@yahyadrama",
+      "url": "https://www.youtube.com/@yahyadrama",
+      "subs": 5,
+      "videos": 84,
+      "views": 6026
+    },
+    "youtube_en": {
+      "name": "Yahya Drama",
+      "handle": "@yahyadramaEN",
+      "url": "https://www.youtube.com/@yahyadramaEN",
+      "subs": 5,
+      "videos": 13,
+      "views": 4380
+    },
+    "tiktok": {
+      "name": "Yahya Drama | دراما يحيى",
+      "handle": "@yehea_drama",
+      "url": "https://www.tiktok.com/@yehea_drama",
+      "followers": 13,
+      "posts": 18
+    },
+    "facebook": {
+      "name": "Mohammed Yehea",
+      "url": "https://www.facebook.com/profile.php?id=100029179912921",
+      "followers": 5600,
+      "earnings_30d_usd": 0.1
+    }
   },
-  "publishing": {"queue_count": 10, "daily_limit": "6/10", "next_slot_eet": "19:00", "published_today": ["غريمي في المسبح سرق قلبي — الحلقة 10: رئيس الاتحاد نفسه", "غريمي في المسبح سرق قلبي — الحلقة 10: سطر المحقق الأخير"], "backlog_remaining": 0},
+  "publishing": {
+    "queue_count": 10,
+    "daily_limit": "6/10",
+    "next_slot_eet": "19:00",
+    "published_today": [
+      "غريمي في المسبح سرق قلبي — الحلقة 10: رئيس الاتحاد نفسه",
+      "غريمي في المسبح سرق قلبي — الحلقة 10: سطر المحقق الأخير"
+    ],
+    "backlog_remaining": 0
+  },
   "episodes": [
-    {"series": "ENEMY | عدوتي", "episode": "EP03", "status": "قيد التوليد", "shots": "16/21", "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة"},
-    {"series": "ENEMY | عدوتي", "episode": "EP04", "status": "في الطابور", "shots": "21/21", "note": "دخلت الطابور — الحلقة + الشورت مستنيين دورهم في النشر"},
-    {"series": "ENEMY | عدوتي", "episode": "EP02", "status": "قيد التوليد", "shots": "0/21", "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير"},
-    {"series": "ENEMY | عدوتي", "episode": "EP05", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "ENEMY | عدوتي", "episode": "EP06", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "ليلى منصور", "episode": "EP05", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "ليلى منصور", "episode": "EP06", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "ليلى منصور", "episode": "EP02", "status": "في الطابور", "shots": "21/21", "note": "دخلت الطابور 13:55 — الحلقة + الشورت مستنيين دورهم في النشر"},
-    {"series": "غريمي في المسبح", "episode": "EP05", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "غريمي في المسبح", "episode": "EP06", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "غريمي في المسبح", "episode": "EP02", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "وصفة الخيانة", "episode": "EP01", "status": "منشورة", "shots": "21/21", "note": "منشورة على يوتيوب"},
-    {"series": "سر المقبرة", "episode": "EP01", "status": "منشورة", "shots": "21/21", "note": "منشورة على القناة الأجنبية"},
-    {"series": "THE WITNESS", "episode": "EP01", "status": "منشورة", "shots": "21/21", "note": "منشورة على القناة الأجنبية"},
-    {"series": "THE WITNESS", "episode": "EP02", "status": "منشورة", "shots": "21/21", "note": "منشورة على القناة الأجنبية"}
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP03",
+      "status": "قيد التوليد",
+      "shots": "16/21",
+      "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة"
+    },
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP04",
+      "status": "في الطابور",
+      "shots": "21/21",
+      "note": "دخلت الطابور — الحلقة + الشورت مستنيين دورهم في النشر"
+    },
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP02",
+      "status": "قيد التوليد",
+      "shots": "0/21",
+      "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير"
+    },
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP05",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP06",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "ليلى منصور",
+      "episode": "EP05",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "ليلى منصور",
+      "episode": "EP06",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "ليلى منصور",
+      "episode": "EP02",
+      "status": "في الطابور",
+      "shots": "21/21",
+      "note": "دخلت الطابور 13:55 — الحلقة + الشورت مستنيين دورهم في النشر"
+    },
+    {
+      "series": "غريمي في المسبح",
+      "episode": "EP05",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "غريمي في المسبح",
+      "episode": "EP06",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "غريمي في المسبح",
+      "episode": "EP02",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "وصفة الخيانة",
+      "episode": "EP01",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "منشورة على يوتيوب"
+    },
+    {
+      "series": "سر المقبرة",
+      "episode": "EP01",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "منشورة على القناة الأجنبية"
+    },
+    {
+      "series": "THE WITNESS",
+      "episode": "EP01",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "منشورة على القناة الأجنبية"
+    },
+    {
+      "series": "THE WITNESS",
+      "episode": "EP02",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "منشورة على القناة الأجنبية"
+    }
   ],
-  "generation": {"status": "شغال كل 15 دقيقة", "last_activity": "تحديث 2026-12-15 12:18: يوتيوب العربي ثابت 5 مشتركين و84 فيديو و6026 مشاهدة (قراءة حية من الـ API)، تيك توك 13 متابع و18 فيديو (قراءة حية)، الأجنبية قراءة الـ API فشلت HTTP 400 تاني فاحتفظنا بآخر قيمة مؤكدة (5 مشتركين و13 فيديو و4380 مشاهدة). الطابور 10 والباكلوج 0، المنشور النهاردة حلقة وشورت المسبح 10، والحلقات زي ما هي بعد مطابقة DONE.md SHA مع فحوصات الواتشر."}
+  "generation": {
+    "status": "شغال كل 15 دقيقة",
+    "last_activity": "تحديث 2026-12-15 12:32: يوتيوب العربي ثابت 5 مشتركين و84 فيديو و6026 مشاهدة (قراءة حية من الـ API)، تيك توك 13 متابع و18 فيديو (قراءة حية)، الأجنبية قراءة الـ API فشلت HTTP 400 تاني فاحتفظنا بآخر قيمة مؤكدة (5 مشتركين و13 فيديو و4380 مشاهدة). الطابور 10 والباكلوج 0، المنشور النهاردة حلقة وشورت المسبح 10، والحلقات زي ما هي بعد مطابقة DONE.md SHA مع فحوصات الواتشر."
+  }
 }
