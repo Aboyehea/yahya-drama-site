@@ -1,5 +1,5 @@
 {
-  "updated_at_eet": "2026-12-20 00:33",
+  "updated_at_eet": "2026-12-20 00:48",
   "channels": {
     "youtube_ar": {
       "name": "Yahya Drama | دراما يحيى",
@@ -14,7 +14,7 @@
       "handle": "@yahyadramaEN",
       "url": "https://www.youtube.com/@yahyadramaEN",
       "subs": 7,
-      "videos": 19,
+      "videos": 20,
       "views": 5176
     },
     "tiktok": {
@@ -32,10 +32,12 @@
     }
   },
   "publishing": {
-    "queue_count": 6,
+    "queue_count": 5,
     "daily_limit": "6/10",
     "next_slot_eet": "19:00",
-    "published_today": [],
+    "published_today": [
+      "THE PROSECUTOR'S WIFE — Episode 1: The File"
+    ],
     "backlog_remaining": 0
   },
   "episodes": [
@@ -146,7 +148,7 @@
     }
   ],
   "generation": {
-    "status": "الطابور 6: عدوتي EP11/EP12 + THE PROSECUTOR'S WIFE EP01 (حلقة+شورت) — لسه مفيش نشر النهاردة",
-    "last_activity": "تحديث 2026-12-20 00:33: الطابور 6 (عدوتي EP11/EP12 + THE PROSECUTOR'S WIFE EP01 حلقة+شورت)، والباكلوج 0، ولسه مفيش نشر النهاردة 2026-12-20. القناة الأجنبية 7 مشتركين و19 فيديو و5176 مشاهدة، عربي 6 مشتركين و90 فيديو و6209 مشاهدة (فحص يوتيوب العربي لسه فاشل HTTP 400 واتسابت آخر قيمة)، تيك توك 13 متابع و21 فيديو (قراية حية). عدوتي EP03 لسه 16/21 مستنية إعادة اللقطات الفاشلة، وEP02 قيد التوليد 0/21."
+    "status": "الطابور 5: عدوتي EP11/EP12 (حلقة+شورت) + شورت THE PROSECUTOR'S WIFE EP01 — واتنشرت حلقة PROSECUTOR'S WIFE EP01 النهاردة",
+    "last_activity": "تحديث 2026-12-20 00:48: اتنشرت THE PROSECUTOR'S WIFE EP01 النهاردة 00:46 على القناة الأجنبية، والطابور بقى 5 (عدوتي EP11/EP12 حلقة+شورت + شورت PROSECUTOR'S WIFE EP01)، والباكلوج 0. القناة الأجنبية 7 مشتركين و20 فيديو و5176 مشاهدة، عربي 6 مشتركين و90 فيديو و6209 مشاهدة (فحص يوتيوب العربي لسه فاشل HTTP 400 واتسابت آخر قيمة)، تيك توك 13 متابع و21 فيديو (قراية حية). عدوتي EP03 لسه 16/21 مستنية إعادة اللقطات الفاشلة، وEP02 قيد التوليد 0/21."
   }
 }
