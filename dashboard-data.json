@@ -1,28 +1,155 @@
 {
-  "updated_at_eet": "2026-12-19 18:03",
+  "updated_at_eet": "2026-12-19 18:18",
   "channels": {
-    "youtube_ar": {"name": "Yahya Drama | دراما يحيى", "handle": "@yahyadrama", "url": "https://www.youtube.com/@yahyadrama", "subs": 6, "videos": 90, "views": 6209},
-    "youtube_en": {"name": "Yahya Drama", "handle": "@yahyadramaEN", "url": "https://www.youtube.com/@yahyadramaEN", "subs": 7, "videos": 19, "views": 5157},
-    "tiktok": {"name": "Yahya Drama | دراما يحيى", "handle": "@yehea_drama", "url": "https://www.tiktok.com/@yehea_drama", "followers": 13, "posts": 21},
-    "facebook": {"name": "Mohammed Yehea", "url": "https://www.facebook.com/profile.php?id=100029179912921", "followers": 5600, "earnings_30d_usd": 0.1}
+    "youtube_ar": {
+      "name": "Yahya Drama | دراما يحيى",
+      "handle": "@yahyadrama",
+      "url": "https://www.youtube.com/@yahyadrama",
+      "subs": 6,
+      "videos": 90,
+      "views": 6209
+    },
+    "youtube_en": {
+      "name": "Yahya Drama",
+      "handle": "@yahyadramaEN",
+      "url": "https://www.youtube.com/@yahyadramaEN",
+      "subs": 7,
+      "videos": 19,
+      "views": 5176
+    },
+    "tiktok": {
+      "name": "Yahya Drama | دراما يحيى",
+      "handle": "@yehea_drama",
+      "url": "https://www.tiktok.com/@yehea_drama",
+      "followers": 13,
+      "posts": 21
+    },
+    "facebook": {
+      "name": "Mohammed Yehea",
+      "url": "https://www.facebook.com/profile.php?id=100029179912921",
+      "followers": 5600,
+      "earnings_30d_usd": 0.1
+    }
   },
-  "publishing": {"queue_count": 6, "daily_limit": "6/10", "next_slot_eet": "19:00", "published_today": ["THE WITNESS — Episode 5: The Album", "THE WITNESS — Episode 5: Look at frame 214"], "backlog_remaining": 0},
+  "publishing": {
+    "queue_count": 6,
+    "daily_limit": "6/10",
+    "next_slot_eet": "19:00",
+    "published_today": [
+      "THE WITNESS — Episode 5: The Album",
+      "THE WITNESS — Episode 5: Look at frame 214"
+    ],
+    "backlog_remaining": 0
+  },
   "episodes": [
-    {"series": "ENEMY | عدوتي", "episode": "EP03", "status": "قيد التوليد", "shots": "16/21", "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة"},
-    {"series": "ENEMY | عدوتي", "episode": "EP04", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "ENEMY | عدوتي", "episode": "EP02", "status": "قيد التوليد", "shots": "0/21", "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير"},
-    {"series": "ENEMY | عدوتي", "episode": "EP05", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "ENEMY | عدوتي", "episode": "EP06", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "ليلى منصور", "episode": "EP05", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "ليلى منصور", "episode": "EP06", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "ليلى منصور", "episode": "EP02", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "غريمي في المسبح", "episode": "EP05", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "غريمي في المسبح", "episode": "EP06", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "غريمي في المسبح", "episode": "EP02", "status": "منشورة", "shots": "21/21", "note": "الحلقة + الشورت اتنشروا"},
-    {"series": "وصفة الخيانة", "episode": "EP01", "status": "منشورة", "shots": "21/21", "note": "منشورة على يوتيوب"},
-    {"series": "سر المقبرة", "episode": "EP01", "status": "منشورة", "shots": "21/21", "note": "منشورة على القناة الأجنبية"},
-    {"series": "THE WITNESS", "episode": "EP01", "status": "منشورة", "shots": "21/21", "note": "منشورة على القناة الأجنبية"},
-    {"series": "THE WITNESS", "episode": "EP02", "status": "منشورة", "shots": "21/21", "note": "منشورة على القناة الأجنبية"}
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP03",
+      "status": "قيد التوليد",
+      "shots": "16/21",
+      "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة"
+    },
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP04",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP02",
+      "status": "قيد التوليد",
+      "shots": "0/21",
+      "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير"
+    },
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP05",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "ENEMY | عدوتي",
+      "episode": "EP06",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "ليلى منصور",
+      "episode": "EP05",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "ليلى منصور",
+      "episode": "EP06",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "ليلى منصور",
+      "episode": "EP02",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "غريمي في المسبح",
+      "episode": "EP05",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "غريمي في المسبح",
+      "episode": "EP06",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "غريمي في المسبح",
+      "episode": "EP02",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "الحلقة + الشورت اتنشروا"
+    },
+    {
+      "series": "وصفة الخيانة",
+      "episode": "EP01",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "منشورة على يوتيوب"
+    },
+    {
+      "series": "سر المقبرة",
+      "episode": "EP01",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "منشورة على القناة الأجنبية"
+    },
+    {
+      "series": "THE WITNESS",
+      "episode": "EP01",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "منشورة على القناة الأجنبية"
+    },
+    {
+      "series": "THE WITNESS",
+      "episode": "EP02",
+      "status": "منشورة",
+      "shots": "21/21",
+      "note": "منشورة على القناة الأجنبية"
+    }
   ],
-  "generation": {"status": "THE WITNESS EP05 اتنشرت هي والشورت — الطابور 6: عدوتي EP11/EP12 + THE PROSECUTOR'S WIFE EP01 (حلقة+شورت)", "last_activity": "تحديث 2026-12-19 18:03: الطابور 6 (عدوتي EP11/EP12 + THE PROSECUTOR'S WIFE EP01 حلقة+شورت)، والباكلوج 0، واتنشر النهاردة THE WITNESS EP05 هي والشورت. القناة الأجنبية 7 مشتركين و19 فيديو و5157 مشاهدة (قرايتين في نفس التشغيل: 5157 وبعدها 5176، فاتسابت القيمة المؤكدة 5157)، عربي 6 مشتركين و90 فيديو و6209 مشاهدة (فحص يوتيوب العربي لسه فاشل HTTP 400 واتسابت آخر قيمة)، تيك توك 13 متابع و21 فيديو (قراية حية). عدوتي EP03 لسه 16/21 مستنية إعادة اللقطات الفاشلة، وEP02 قيد التوليد 0/21."}
+  "generation": {
+    "status": "THE WITNESS EP05 اتنشرت هي والشورت — الطابور 6: عدوتي EP11/EP12 + THE PROSECUTOR'S WIFE EP01 (حلقة+شورت)",
+    "last_activity": "تحديث 2026-12-19 18:18: الطابور 6 (عدوتي EP11/EP12 + THE PROSECUTOR'S WIFE EP01 حلقة+شورت)، والباكلوج 0، واتنشر النهاردة THE WITNESS EP05 هي والشورت. القناة الأجنبية 7 مشتركين و19 فيديو و5176 مشاهدة (قرايتين متفقين في نفس التشغيل)، عربي 6 مشتركين و90 فيديو و6209 مشاهدة (فحص يوتيوب العربي لسه فاشل HTTP 400 واتسابت آخر قيمة)، تيك توك 13 متابع و21 فيديو (قراية حية). عدوتي EP03 لسه 16/21 مستنية إعادة اللقطات الفاشلة، وEP02 قيد التوليد 0/21."
+  }
 }
