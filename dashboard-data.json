@@ -1,12 +1,12 @@
 {
-  "updated_at_eet": "2026-12-21 03:32",
+  "updated_at_eet": "2026-12-21 03:47",
   "channels": {
     "youtube_ar": {
       "name": "Yahya Drama | دراما يحيى",
       "handle": "@yahyadrama",
       "url": "https://www.youtube.com/@yahyadrama",
       "subs": 6,
-      "videos": 92,
+      "videos": 93,
       "views": 6344
     },
     "youtube_en": {
@@ -32,13 +32,14 @@
     }
   },
   "publishing": {
-    "queue_count": 2,
+    "queue_count": 1,
     "daily_limit": "6/10",
     "next_slot_eet": "19:00",
     "published_today": [
       "THE CONTRACT HEIR — Episode 2: Page Fourteen",
       "THE CONTRACT HEIR — Episode 2: I know it's fake",
-      "ENEMY | عدوتي — الحلقة 11: اسألوه هو"
+      "ENEMY | عدوتي — الحلقة 11: اسألوه هو",
+      "ENEMY | عدوتي — الحلقة 12: الصفحة كلها"
     ],
     "backlog_remaining": 0
   },
@@ -150,7 +151,7 @@
     }
   ],
   "generation": {
-    "status": "الطابور 2: حلقة+شورت عدوتي EP12 — واتنشر النهاردة حلقة+شورت CONTRACT HEIR EP02 وشورت عدوتي EP11",
-    "last_activity": "تحديث 2026-12-21 03:32: الطابور 2 (حلقة+شورت عدوتي EP12)، الباكلوج 0، واتنشرت النهاردة حلقة+شورت CONTRACT HEIR EP02 وشورت عدوتي EP11. عربي 6 مشتركين و92 فيديو و6344 مشاهدة (قراية حية)، أجنبي 7 مشتركين و23 فيديو و5741 مشاهدة (قراية حية)، تيك توك 13 متابع و21 فيديو (قراية حية من الصفحة)."
+    "status": "الطابور 1: شورت عدوتي EP12 — واتنشر النهاردة حلقة+شورت CONTRACT HEIR EP02 وشورت عدوتي EP11 وحلقة عدوتي EP12",
+    "last_activity": "تحديث 2026-12-21 03:47: الطابور 1 (شورت عدوتي EP12)، الباكلوج 0، واتنشرت النهاردة حلقة+شورت CONTRACT HEIR EP02 وشورت عدوتي EP11 وحلقة عدوتي EP12. عربي 6 مشتركين و93 فيديو و6344 مشاهدة (قراية حية)، أجنبي 7 مشتركين و23 فيديو و5741 مشاهدة (قراية حية)، تيك توك 13 متابع و21 فيديو (قراية حية من الصفحة)."
   }
 }
