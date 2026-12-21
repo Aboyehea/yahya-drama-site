@@ -1,157 +1,157 @@
 {
-  "updated_at_eet": "2026-12-21 20:33",
-  "channels": {
-    "youtube_ar": {
-      "name": "Yahya Drama | دراما يحيى",
-      "handle": "@yahyadrama",
-      "url": "https://www.youtube.com/@yahyadrama",
-      "subs": 6,
-      "videos": 93,
-      "views": 6376
-    },
-    "youtube_en": {
-      "name": "Yahya Drama",
-      "handle": "@yahyadramaEN",
-      "url": "https://www.youtube.com/@yahyadramaEN",
-      "subs": 7,
-      "videos": 23,
-      "views": 6057
-    },
-    "tiktok": {
-      "name": "Yahya Drama | دراما يحيى",
-      "handle": "@yehea_drama",
-      "url": "https://www.tiktok.com/@yehea_drama",
-      "followers": 13,
-      "posts": 21
-    },
-    "facebook": {
-      "name": "Mohammed Yehea",
-      "url": "https://www.facebook.com/profile.php?id=100029179912921",
-      "followers": 5600,
-      "earnings_30d_usd": 0.1
-    }
+ "updated_at_eet": "2026-12-21 20:49",
+ "channels": {
+  "youtube_ar": {
+   "name": "Yahya Drama | دراما يحيى",
+   "handle": "@yahyadrama",
+   "url": "https://www.youtube.com/@yahyadrama",
+   "subs": 6,
+   "videos": 93,
+   "views": 6376
   },
-  "publishing": {
-    "queue_count": 1,
-    "daily_limit": "6/10",
-    "next_slot_eet": "19:00",
-    "published_today": [
-      "THE CONTRACT HEIR — Episode 2: Page Fourteen",
-      "THE CONTRACT HEIR — Episode 2: I know it's fake",
-      "ENEMY | عدوتي — الحلقة 11: اسألوه هو",
-      "ENEMY | عدوتي — الحلقة 12: الصفحة كلها"
-    ],
-    "backlog_remaining": 0
+  "youtube_en": {
+   "name": "Yahya Drama",
+   "handle": "@yahyadramaEN",
+   "url": "https://www.youtube.com/@yahyadramaEN",
+   "subs": 7,
+   "videos": 23,
+   "views": 6057
   },
-  "episodes": [
-    {
-      "series": "ENEMY | عدوتي",
-      "episode": "EP03",
-      "status": "قيد التوليد",
-      "shots": "16/21",
-      "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة"
-    },
-    {
-      "series": "ENEMY | عدوتي",
-      "episode": "EP04",
-      "status": "منشورة",
-      "shots": "21/21",
-      "note": "الحلقة + الشورت اتنشروا"
-    },
-    {
-      "series": "ENEMY | عدوتي",
-      "episode": "EP02",
-      "status": "قيد التوليد",
-      "shots": "0/21",
-      "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير"
-    },
-    {
-      "series": "ENEMY | عدوتي",
-      "episode": "EP05",
-      "status": "منشورة",
-      "shots": "21/21",
-      "note": "الحلقة + الشورت اتنشروا"
-    },
-    {
-      "series": "ENEMY | عدوتي",
-      "episode": "EP06",
-      "status": "منشورة",
-      "shots": "21/21",
-      "note": "الحلقة + الشورت اتنشروا"
-    },
-    {
-      "series": "ليلى منصور",
-      "episode": "EP05",
-      "status": "منشورة",
-      "shots": "21/21",
-      "note": "الحلقة + الشورت اتنشروا"
-    },
-    {
-      "series": "ليلى منصور",
-      "episode": "EP06",
-      "status": "منشورة",
-      "shots": "21/21",
-      "note": "الحلقة + الشورت اتنشروا"
-    },
-    {
-      "series": "ليلى منصور",
-      "episode": "EP02",
-      "status": "منشورة",
-      "shots": "21/21",
-      "note": "الحلقة + الشورت اتنشروا"
-    },
-    {
-      "series": "غريمي في المسبح",
-      "episode": "EP05",
-      "status": "منشورة",
-      "shots": "21/21",
-      "note": "الحلقة + الشورت اتنشروا"
-    },
-    {
-      "series": "غريمي في المسبح",
-      "episode": "EP06",
-      "status": "منشورة",
-      "shots": "21/21",
-      "note": "الحلقة + الشورت اتنشروا"
-    },
-    {
-      "series": "غريمي في المسبح",
-      "episode": "EP02",
-      "status": "منشورة",
-      "shots": "21/21",
-      "note": "الحلقة + الشورت اتنشروا"
-    },
-    {
-      "series": "وصفة الخيانة",
-      "episode": "EP01",
-      "status": "منشورة",
-      "shots": "21/21",
-      "note": "منشورة على يوتيوب"
-    },
-    {
-      "series": "سر المقبرة",
-      "episode": "EP01",
-      "status": "منشورة",
-      "shots": "21/21",
-      "note": "منشورة على القناة الأجنبية"
-    },
-    {
-      "series": "THE WITNESS",
-      "episode": "EP01",
-      "status": "منشورة",
-      "shots": "21/21",
-      "note": "منشورة على القناة الأجنبية"
-    },
-    {
-      "series": "THE WITNESS",
-      "episode": "EP02",
-      "status": "منشورة",
-      "shots": "21/21",
-      "note": "منشورة على القناة الأجنبية"
-    }
-  ],
-  "generation": {
-    "status": "الطابور 1: شورت عدوتي EP12 — واتنشر النهاردة حلقة+شورت CONTRACT HEIR EP02 وشورت عدوتي EP11 وحلقة عدوتي EP12",
-    "last_activity": "تحديث 2026-12-21 20:33: الطابور 1 (شورت عدوتي EP12)، الباكلوج 0، واتنشرت النهاردة حلقة+شورت CONTRACT HEIR EP02 وشورت عدوتي EP11 وحلقة عدوتي EP12. عربي 6 مشتركين و93 فيديو و6376 مشاهدة، أجنبي 7 مشتركين و23 فيديو و6057 مشاهدة، تيك توك 13 متابع و21 فيديو (قراية حية من الصفحة)."
+  "tiktok": {
+   "name": "Yahya Drama | دراما يحيى",
+   "handle": "@yehea_drama",
+   "url": "https://www.tiktok.com/@yehea_drama",
+   "followers": 13,
+   "posts": 21
+  },
+  "facebook": {
+   "name": "Mohammed Yehea",
+   "url": "https://www.facebook.com/profile.php?id=100029179912921",
+   "followers": 5600,
+   "earnings_30d_usd": 0.1
   }
+ },
+ "publishing": {
+  "queue_count": 1,
+  "daily_limit": "6/10",
+  "next_slot_eet": "19:00",
+  "published_today": [
+   "THE CONTRACT HEIR — Episode 2: Page Fourteen",
+   "THE CONTRACT HEIR — Episode 2: I know it's fake",
+   "ENEMY | عدوتي — الحلقة 11: اسألوه هو",
+   "ENEMY | عدوتي — الحلقة 12: الصفحة كلها"
+  ],
+  "backlog_remaining": 0
+ },
+ "episodes": [
+  {
+   "series": "ENEMY | عدوتي",
+   "episode": "EP03",
+   "status": "قيد التوليد",
+   "shots": "16/21",
+   "note": "اتفحصت: 16 ناجح و5 فاشل — مستنية إعادة اللقطات الفاشلة"
+  },
+  {
+   "series": "ENEMY | عدوتي",
+   "episode": "EP04",
+   "status": "منشورة",
+   "shots": "21/21",
+   "note": "الحلقة + الشورت اتنشروا"
+  },
+  {
+   "series": "ENEMY | عدوتي",
+   "episode": "EP02",
+   "status": "قيد التوليد",
+   "shots": "0/21",
+   "note": "اختبار الحوار فشل — اللقطات هتتولد صامتة والدبلجة من المدير"
+  },
+  {
+   "series": "ENEMY | عدوتي",
+   "episode": "EP05",
+   "status": "منشورة",
+   "shots": "21/21",
+   "note": "الحلقة + الشورت اتنشروا"
+  },
+  {
+   "series": "ENEMY | عدوتي",
+   "episode": "EP06",
+   "status": "منشورة",
+   "shots": "21/21",
+   "note": "الحلقة + الشورت اتنشروا"
+  },
+  {
+   "series": "ليلى منصور",
+   "episode": "EP05",
+   "status": "منشورة",
+   "shots": "21/21",
+   "note": "الحلقة + الشورت اتنشروا"
+  },
+  {
+   "series": "ليلى منصور",
+   "episode": "EP06",
+   "status": "منشورة",
+   "shots": "21/21",
+   "note": "الحلقة + الشورت اتنشروا"
+  },
+  {
+   "series": "ليلى منصور",
+   "episode": "EP02",
+   "status": "منشورة",
+   "shots": "21/21",
+   "note": "الحلقة + الشورت اتنشروا"
+  },
+  {
+   "series": "غريمي في المسبح",
+   "episode": "EP05",
+   "status": "منشورة",
+   "shots": "21/21",
+   "note": "الحلقة + الشورت اتنشروا"
+  },
+  {
+   "series": "غريمي في المسبح",
+   "episode": "EP06",
+   "status": "منشورة",
+   "shots": "21/21",
+   "note": "الحلقة + الشورت اتنشروا"
+  },
+  {
+   "series": "غريمي في المسبح",
+   "episode": "EP02",
+   "status": "منشورة",
+   "shots": "21/21",
+   "note": "الحلقة + الشورت اتنشروا"
+  },
+  {
+   "series": "وصفة الخيانة",
+   "episode": "EP01",
+   "status": "منشورة",
+   "shots": "21/21",
+   "note": "منشورة على يوتيوب"
+  },
+  {
+   "series": "سر المقبرة",
+   "episode": "EP01",
+   "status": "منشورة",
+   "shots": "21/21",
+   "note": "منشورة على القناة الأجنبية"
+  },
+  {
+   "series": "THE WITNESS",
+   "episode": "EP01",
+   "status": "منشورة",
+   "shots": "21/21",
+   "note": "منشورة على القناة الأجنبية"
+  },
+  {
+   "series": "THE WITNESS",
+   "episode": "EP02",
+   "status": "منشورة",
+   "shots": "21/21",
+   "note": "منشورة على القناة الأجنبية"
+  }
+ ],
+ "generation": {
+  "status": "الطابور 1: شورت عدوتي EP12 — واتنشر النهاردة حلقة+شورت CONTRACT HEIR EP02 وشورت عدوتي EP11 وحلقة عدوتي EP12",
+  "last_activity": "تحديث 2026-12-21 20:49: الطابور 1 (شورت عدوتي EP12)، الباكلوج 0، واتنشرت النهاردة حلقة+شورت CONTRACT HEIR EP02 وشورت عدوتي EP11 وحلقة عدوتي EP12. عربي 6 مشتركين و93 فيديو و6376 مشاهدة، أجنبي 7 مشتركين و23 فيديو و6057 مشاهدة، تيك توك 13 متابع و21 فيديو (قراية حية من الصفحة)."
+ }
 }
