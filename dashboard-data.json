@@ -1,5 +1,5 @@
 {
- "updated_at_eet": "2026-12-26 04:32",
+ "updated_at_eet": "2026-12-26 04:48",
  "channels": {
   "youtube_ar": {
    "name": "Yahya Drama | دراما يحيى",
@@ -14,7 +14,7 @@
    "handle": "@yahyadramaEN",
    "url": "https://www.youtube.com/@yahyadramaEN",
    "subs": 7,
-   "videos": 24,
+   "videos": 25,
    "views": 6213
   },
   "tiktok": {
@@ -32,11 +32,12 @@
   }
  },
  "publishing": {
-  "queue_count": 1,
+  "queue_count": 0,
   "daily_limit": "6/10",
   "next_slot_eet": "20:00",
   "published_today": [
-   "THE NANNY'S SECRET — Episode 2: The Photograph"
+   "THE NANNY'S SECRET — Episode 2: The Photograph",
+   "THE NANNY'S SECRET — Episode 2: It is me."
   ],
   "backlog_remaining": 0
  },
@@ -148,7 +149,7 @@
   }
  ],
  "generation": {
-  "status": "في الطابور شورت — حلقة NANNY'S SECRET EP02 اتنشرت النهاردة",
-  "last_activity": "تحديث 2026-12-26 04:32: الطابور 1 (THE NANNY'S SECRET EP02 شورت) والباكلوج 0، وحلقة THE NANNY'S SECRET EP02 اتنشرت النهاردة. عربي 6 مشتركين و94 فيديو و6576 مشاهدة، أجنبي 7 مشتركين و24 فيديو و6213 مشاهدة، تيك توك 13 متابع و22 فيديو (قراية حية من الصفحة)."
+  "status": "الطابور فاضي — حلقة وشورت NANNY'S SECRET EP02 اتنشروا النهاردة",
+  "last_activity": "تحديث 2026-12-26 04:48: الطابور 0 والباكلوج 0، وحلقة وشورت THE NANNY'S SECRET EP02 اتنشروا النهاردة. عربي 6 مشتركين و94 فيديو و6576 مشاهدة، أجنبي 7 مشتركين و25 فيديو و6213 مشاهدة، تيك توك 13 متابع و22 فيديو (قراية حية من الصفحة)."
  }
 }
